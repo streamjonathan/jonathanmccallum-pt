@@ -28,8 +28,8 @@ Lê em Mateus 8:5-13 e Lucas 7:1-10.
 
 Continua a ler:
 
+- [O servo do centurião: dize somente uma palavra — Matthew 8:5-13](https://jonathanmccallum-pt.pages.dev/2026/11/24/the-centurions-servant/)
 - [A mulher cananeia: até os cachorrinhos comem das migalhas](https://jonathanmccallum-pt.pages.dev/2026/11/24/the-canaanite-woman/)
 - [O Rei servo: Ele lhes lavou os pés](https://jonathanmccallum-pt.pages.dev/2026/11/24/the-servant-king/)
 - [O servo que não perdoou: muito perdoado, pouco perdoando](https://jonathanmccallum-pt.pages.dev/2026/11/24/the-unforgiving-servant/)
 - [O paralítico pelo telhado: desceram-no pelo teto](https://jonathanmccallum-pt.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
-- [O leproso curado: quero, sê limpo](https://jonathanmccallum-pt.pages.dev/2026/11/24/the-leper-healed/)
